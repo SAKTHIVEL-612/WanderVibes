@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONTACT US</title>
+    <style>
+        * {
+            margin: 0;
+        }
+
+        .contact {
+            height: 90vh;
+            padding: 40px 20px;
+            text-align: center;
+            background: #DDF2FD;
+        }
+
+        .contact form {
+            max-width: 50%;
+            margin: auto;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .contact input,
+        .contact textarea {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        .contact button {
+            background-color: #16486b;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background-color: #053B50;
+        }
+
+        .btn-container {
+            width: 100%;
+            height: 100px;
+            display: flex;
+            justify-content: center;
+        }
+
+
+        .btn {
+            height: 45px;
+            width: 100px;
+            background-color: #164863;
+            color: white;
+            border-radius: 20px;
+            margin-right: 20px;
+        }
+
+        .btn a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contact">
+        <h2>Contact Us</h2><br>
+        <form>
+            <input type="text" placeholder="Full Name" required />
+            <input type="email" placeholder="Email Address" required />
+            <textarea placeholder="Your Message" rows="4" required></textarea>
+            <button type="submit">Send Message</button>
+            <div class="btn-container">
+                <button class="btn"><a href="./index.html">Back</a></button>
+            </div>
+        </form>
+    </div>
+
+
+</body>
+
+</html>
